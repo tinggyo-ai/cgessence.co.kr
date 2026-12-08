@@ -12,7 +12,7 @@
   <link rel="icon" type="image/png" href="img/favicon.png?v=1" />
   <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=1" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="css/site.css?v=9" />
+  <link rel="stylesheet" href="css/site.css?v=10" />
 </head>
 <body>
 
@@ -23,13 +23,22 @@
       <span class="brand-name"><b>CG</b>Essence</span>
     </a>
     <ul class="nav__links">
-      <li><a href="./"       class="nav__link nav__link--on">회사 소개</a></li>
-      <li><a href="servigent/" class="nav__link">서비전트 <span style="font-size:0.8em;color:var(--ghost)">그룹웨어</span></a></li>
-      <li><a href="servit/" class="nav__link">서비트 <span style="font-size:0.8em;color:var(--ghost)">자산관리</span></a></li>
-      <li><a href="serviq/"  class="nav__link">서비큐 <span style="font-size:0.8em;color:var(--ghost)">SERVIQ</span></a></li>
-      <li><a href="servim/" class="nav__link">서빔 <span style="font-size:0.8em;color:var(--ghost)">메신저</span></a></li>
-      <li><a href="essenna-b/" class="nav__link">에센나B <span style="font-size:0.8em;color:var(--ghost)">기업</span></a></li>
-      <li><a href="essenna/"   class="nav__link">에센나S <span style="font-size:0.8em;color:var(--ghost)">학원</span></a></li>
+      <li><a href="./" class="nav__link nav__link--on">회사 소개</a></li>
+      <li class="nav__dd"><a href="#ai-groupware" class="nav__link">AI 그룹웨어</a>
+        <div class="nav__menu">
+          <a href="servigent/">서비전트 <span>그룹웨어</span></a>
+          <a href="servit/">서비트 <span>자산관리</span></a>
+          <a href="servim/">서빔 <span>메신저</span></a>
+        </div></li>
+      <li class="nav__dd"><a href="#ai-itsm" class="nav__link">AI ITSM</a>
+        <div class="nav__menu">
+          <a href="serviq/">서비큐 <span>IT 서비스데스크</span></a>
+        </div></li>
+      <li class="nav__dd"><a href="#ai-chatbot" class="nav__link">AI 챗봇</a>
+        <div class="nav__menu">
+          <a href="essenna-b/">에센나B <span>기업</span></a>
+          <a href="essenna/">에센나S <span>학원</span></a>
+        </div></li>
       <li><a href="#contact" class="nav__link nav__link--cta">도입 문의</a></li>
     </ul>
     <button class="nav__hamburger" id="navToggle" aria-label="메뉴 열기">
@@ -37,13 +46,16 @@
     </button>
   </div>
   <div class="nav__mobile">
-    <a href="./"       class="nav__link">회사 소개</a>
-    <a href="servigent/" class="nav__link">서비전트 그룹웨어</a>
-    <a href="servit/" class="nav__link">서비트 자산관리</a>
-    <a href="serviq/"  class="nav__link">서비큐 SERVIQ</a>
-    <a href="servim/" class="nav__link">서빔 메신저</a>
-    <a href="essenna-b/" class="nav__link">에센나B 기업</a>
-    <a href="essenna/"   class="nav__link">에센나S 학원</a>
+    <a href="./" class="nav__link">회사 소개</a>
+    <span class="nav__group">AI 그룹웨어 시스템</span>
+    <a href="servigent/" class="nav__link nav__link--sub">서비전트 그룹웨어</a>
+    <a href="servit/" class="nav__link nav__link--sub">서비트 자산관리</a>
+    <a href="servim/" class="nav__link nav__link--sub">서빔 메신저</a>
+    <span class="nav__group">AI ITSM 자동화 시스템</span>
+    <a href="serviq/" class="nav__link nav__link--sub">서비큐 IT 서비스데스크</a>
+    <span class="nav__group">AI 자동화 챗봇</span>
+    <a href="essenna-b/" class="nav__link nav__link--sub">에센나B 기업</a>
+    <a href="essenna/" class="nav__link nav__link--sub">에센나S 학원</a>
     <a href="#contact" class="nav__link">도입 문의</a>
   </div>
 </nav>
@@ -202,45 +214,60 @@
     <div class="section__head section__head--center">
       <span class="eyebrow">BUSINESS</span>
       <h2 class="section__title">CGEssence의 사업 영역</h2>
-      <p class="section__desc">기업의 사내 업무 · 자산 관리 · IT 운영, 그리고 학원 — 같은 일이 되풀이되는 현장에서, 사람에게는 본질적인 일만 남깁니다.</p>
+      <p class="section__desc">AI 그룹웨어 · AI ITSM 자동화 · AI 자동화 챗봇 — 같은 일이 되풀이되는 현장에서, 사람에게는 본질적인 일만 남깁니다.</p>
     </div>
-    <div class="biz biz--6">
-      <a href="servigent/" class="biz__card" style="background-image:url('img/photos/biz-servigent.jpg')">
-        <span class="biz__tag">기업 · 그룹웨어</span>
-        <h3 class="biz__name">SERVIGENT<small>서비전트</small></h3>
-        <p class="biz__desc">사내 업무 포털 그룹웨어. 전자결재 · 근태 · 업무일지 · 사내 메일 · 인사 · 급여에 사내 메신저 · 화상회의까지 한 화면에서 처리합니다.</p>
-        <span class="biz__more">서비전트 자세히 보기</span>
-      </a>
-      <a href="servit/" class="biz__card" style="background-image:linear-gradient(rgba(5,14,32,0.35),rgba(5,14,32,0.35)),url('img/photos/biz-servit.jpg')">
-        <span class="biz__tag">기업 · 자산관리</span>
-        <h3 class="biz__name">SERVIT<small>서비트</small></h3>
-        <p class="biz__desc">자산관리 ERP. 구매 · 입고부터 감가상각 · 재고 실사 · 폐기까지 회사 자산을 한곳에서 관리합니다.</p>
-        <span class="biz__more">서비트 자세히 보기</span>
-      </a>
-      <a href="serviq/" class="biz__card" style="background-image:url('img/photos/biz-serviq.jpg')">
-        <span class="biz__tag">기업 · IT 운영</span>
-        <h3 class="biz__name">SERVIQ<small>서비큐</small></h3>
-        <p class="biz__desc">AI IT 서비스데스크. 1선 대응은 AI가 맡고, 엔지니어는 판단이 필요한 건에 집중합니다.</p>
-        <span class="biz__more">서비큐 자세히 보기</span>
-      </a>
-      <a href="servim/" class="biz__card" style="background-image:linear-gradient(rgba(5,14,32,0.4),rgba(5,14,32,0.4)),url('img/photos/biz-servim.jpg')">
-        <span class="biz__tag">기업 · 사내 소통</span>
-        <h3 class="biz__name">SERVIM<small>서빔</small></h3>
-        <p class="biz__desc">사내 전용 메신저. 채널 · 1:1 대화 · 화상회의 · 파일 공유를 회사가 발급한 계정 안에서만 주고받습니다.</p>
-        <span class="biz__more">서빔 자세히 보기</span>
-      </a>
-      <a href="essenna-b/" class="biz__card" style="background-image:linear-gradient(rgba(5,14,32,0.3),rgba(5,14,32,0.3)),url('img/photos/biz-essenna-b.jpg')">
-        <span class="biz__tag">기업 · 사내 업무</span>
-        <h3 class="biz__name">ESSENNA B<small>에센나B</small></h3>
-        <p class="biz__desc">회사 업무 AI 챗봇. 직원 질문에 회사 규정을 근거로 조항까지 짚어 답합니다.</p>
-        <span class="biz__more">에센나B 자세히 보기</span>
-      </a>
-      <a href="essenna/" class="biz__card" style="background-image:url('img/photos/biz-essenna.jpg')">
-        <span class="biz__tag">교육 · 학원</span>
-        <h3 class="biz__name">ESSENNA S<small>에센나S</small></h3>
-        <p class="biz__desc">학원 전용 AI 챗봇. 학원의 교재와 수업 기록을 근거로 학생 · 학부모님 질문에 답합니다.</p>
-        <span class="biz__more">에센나S 자세히 보기</span>
-      </a>
+    <div class="bizg">
+      <div class="bizg__group bizg__group--3" id="ai-groupware">
+        <div class="bizg__head"><span class="bizg__no">01</span><div><h3 class="bizg__title">AI 그룹웨어 시스템</h3><p class="bizg__desc">결재 · 근태 · 메신저 · 자산까지, 회사 업무를 한 계정으로 처리합니다.</p></div></div>
+        <div class="biz biz--6 biz--g3">
+        <a href="servigent/" class="biz__card" style="background-image:url('img/photos/biz-servigent.jpg')">
+          <span class="biz__tag">기업 · 그룹웨어</span>
+          <h3 class="biz__name">SERVIGENT<small>서비전트</small></h3>
+          <p class="biz__desc">사내 업무 포털 그룹웨어. 전자결재 · 근태 · 업무일지 · 사내 메일 · 인사 · 급여에 사내 메신저 · 화상회의까지 한 화면에서 처리합니다.</p>
+          <span class="biz__more">서비전트 자세히 보기</span>
+        </a>
+        <a href="servit/" class="biz__card" style="background-image:linear-gradient(rgba(5,14,32,0.35),rgba(5,14,32,0.35)),url('img/photos/biz-servit.jpg')">
+          <span class="biz__tag">기업 · 자산관리</span>
+          <h3 class="biz__name">SERVIT<small>서비트</small></h3>
+          <p class="biz__desc">자산관리 ERP. 구매 · 입고부터 감가상각 · 재고 실사 · 폐기까지 회사 자산을 한곳에서 관리합니다.</p>
+          <span class="biz__more">서비트 자세히 보기</span>
+        </a>
+        <a href="servim/" class="biz__card" style="background-image:linear-gradient(rgba(5,14,32,0.4),rgba(5,14,32,0.4)),url('img/photos/biz-servim.jpg')">
+          <span class="biz__tag">기업 · 사내 소통</span>
+          <h3 class="biz__name">SERVIM<small>서빔</small></h3>
+          <p class="biz__desc">사내 전용 메신저. 채널 · 1:1 대화 · 화상회의 · 파일 공유를 회사가 발급한 계정 안에서만 주고받습니다.</p>
+          <span class="biz__more">서빔 자세히 보기</span>
+        </a>
+        </div>
+      </div>
+      <div class="bizg__group bizg__group--1" id="ai-itsm">
+        <div class="bizg__head"><span class="bizg__no">02</span><div><h3 class="bizg__title">AI ITSM 자동화 시스템</h3><p class="bizg__desc">IT 문의 접수부터 1선 답변까지 AI가 먼저 처리합니다.</p></div></div>
+        <div class="biz biz--6 biz--g1">
+        <a href="serviq/" class="biz__card" style="background-image:url('img/photos/biz-serviq.jpg')">
+          <span class="biz__tag">기업 · IT 운영</span>
+          <h3 class="biz__name">SERVIQ<small>서비큐</small></h3>
+          <p class="biz__desc">AI IT 서비스데스크. 1선 대응은 AI가 맡고, 엔지니어는 판단이 필요한 건에 집중합니다.</p>
+          <span class="biz__more">서비큐 자세히 보기</span>
+        </a>
+        </div>
+      </div>
+      <div class="bizg__group bizg__group--2" id="ai-chatbot">
+        <div class="bizg__head"><span class="bizg__no">03</span><div><h3 class="bizg__title">AI 자동화 챗봇</h3><p class="bizg__desc">회사 규정 · 학원 교재를 근거로 질문에 바로 답합니다.</p></div></div>
+        <div class="biz biz--6 biz--g2">
+        <a href="essenna-b/" class="biz__card" style="background-image:linear-gradient(rgba(5,14,32,0.3),rgba(5,14,32,0.3)),url('img/photos/biz-essenna-b.jpg')">
+          <span class="biz__tag">기업 · 사내 업무</span>
+          <h3 class="biz__name">ESSENNA B<small>에센나B</small></h3>
+          <p class="biz__desc">회사 업무 AI 챗봇. 직원 질문에 회사 규정을 근거로 조항까지 짚어 답합니다.</p>
+          <span class="biz__more">에센나B 자세히 보기</span>
+        </a>
+        <a href="essenna/" class="biz__card" style="background-image:url('img/photos/biz-essenna.jpg')">
+          <span class="biz__tag">교육 · 학원</span>
+          <h3 class="biz__name">ESSENNA S<small>에센나S</small></h3>
+          <p class="biz__desc">학원 전용 AI 챗봇. 학원의 교재와 수업 기록을 근거로 학생 · 학부모님 질문에 답합니다.</p>
+          <span class="biz__more">에센나S 자세히 보기</span>
+        </a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -313,8 +340,8 @@
         <a href="./">회사 소개</a>
         <a href="servigent/">서비전트</a>
         <a href="servit/">서비트</a>
-        <a href="serviq/">서비큐</a>
         <a href="servim/">서빔</a>
+        <a href="serviq/">서비큐</a>
         <a href="essenna-b/">에센나B</a>
         <a href="essenna/">에센나S</a>
         <a href="#contact">도입 문의</a>

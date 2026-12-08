@@ -86,6 +86,18 @@ b, strong { font-weight: 700; }
 }
 .nav__mobile .nav__link { padding: 13px 12px; font-size: 1.02rem; }
 .nav--open .nav__mobile { display: flex; }
+/* 메뉴 세 묶음(12-08): AI 그룹웨어 · AI ITSM · AI 챗봇 — 묶음 이름에 마우스를 올리면 제품 목록 */
+.nav__dd { position: relative; }
+.nav__dd > .nav__link::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: translateY(-3px) rotate(45deg); opacity: 0.5; }
+.nav__menu { position: absolute; top: 100%; left: 0; z-index: 101; display: none; flex-direction: column; min-width: 210px; margin-top: 8px; padding: 8px; background: #fff; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 14px 34px rgba(11,26,51,0.12); }
+.nav__menu::before { content: ""; position: absolute; left: 0; right: 0; top: -10px; height: 10px; }  /* 묶음 이름과 목록 사이 빈틈에서 닫히지 않게 */
+.nav__dd:hover .nav__menu, .nav__dd:focus-within .nav__menu { display: flex; }
+.nav__menu a { padding: 10px 12px; border-radius: 8px; font-size: 0.95rem; font-weight: 500; color: var(--text); white-space: nowrap; }
+.nav__menu a span { margin-left: 4px; font-size: 0.8em; color: var(--ghost); }
+.nav__menu a:hover { background: var(--bg-soft); color: var(--navy); }
+.nav__menu a.on { color: var(--blue); font-weight: 700; }
+.nav__group { padding: 14px 12px 4px; font-size: 0.78rem; font-weight: 700; color: var(--ghost); letter-spacing: 0.02em; }
+.nav__mobile .nav__link--sub { padding-left: 24px; }
 
 /* ── 공통 요소 ───────────────────────────── */
 .btn {
@@ -282,7 +294,7 @@ h1, h2, h3 { color: var(--navy); letter-spacing: -0.02em; line-height: 1.32; }
 
 /* ── 반응형 ─────────────────────────────── */
 @media (max-width: 1100px) {
-  .nav__links .nav__link span { display: none; }  /* 좁은 폭: 메뉴 옆 회색 보조 글씨(그룹웨어 · 자산관리 · SERVIQ · 메신저 · 기업 · 학원) 숨김 */
+  .nav__links .nav__link span { display: none; }  /* 좁은 폭: 메뉴 옆 회색 보조 글씨 숨김(12-08 세 묶음 뒤로는 묶음 목록 안에만 있음) */
 }
 @media (max-width: 880px) {
   .nav__links { display: none; }  /* 메뉴 8칸이 한 줄에 안 들어가는 폭부터 햄버거 메뉴 */
@@ -427,10 +439,31 @@ h1, h2, h3 { color: var(--navy); letter-spacing: -0.02em; line-height: 1.32; }
 .biz__more { margin-top: 22px; font-weight: 700; font-size: 0.98rem; }
 .biz__more::after { content: " →"; transition: margin 0.2s; }
 .biz__card:hover .biz__more::after { margin-left: 4px; }
-/* 카드 6장: 윗줄 3장(서비전트 · 서비트 · 서비큐) + 아랫줄 3장(서빔 · 에센나B · 에센나S) */
+/* 카드 6장(크기 · 글꼴은 그대로) */
 .biz--6 { grid-template-columns: repeat(3, 1fr); }
 .biz--6 .biz__card { min-height: 360px; padding: 32px 28px; }
 .biz--6 .biz__name { font-size: 1.7rem; }
+/* 세 묶음(12-08): 윗줄 AI 그룹웨어 시스템 3장 · 아랫줄 AI ITSM 자동화 시스템 1장 + AI 자동화 챗봇 2장 — 카드 칸은 예전 3칸 격자 그대로 */
+.bizg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 56px 22px; }
+.bizg__group { display: flex; flex-direction: column; min-width: 0; scroll-margin-top: 88px; }
+.bizg__group--3 { grid-column: span 3; }
+.bizg__group--2 { grid-column: span 2; }
+.bizg__head { display: flex; align-items: flex-start; gap: 14px; min-height: 92px; margin-bottom: 20px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,0.14); }
+.bizg__no { padding-top: 5px; font-size: 0.85rem; font-weight: 800; color: #7cc4ff; letter-spacing: 0.06em; }
+.bizg__title { font-size: 1.32rem; font-weight: 800; color: #fff; letter-spacing: -0.02em; }
+.bizg__desc { margin-top: 4px; font-size: 0.95rem; color: rgba(255,255,255,0.6); }
+.bizg .biz { flex: 1; }
+.bizg .biz--g3 { grid-template-columns: repeat(3, 1fr); }
+.bizg .biz--g2 { grid-template-columns: repeat(2, 1fr); }
+.bizg .biz--g1 { grid-template-columns: 1fr; }
+@media (max-width: 1024px) {
+  .bizg { grid-template-columns: 1fr; gap: 44px; }
+  .bizg__group--3, .bizg__group--2 { grid-column: auto; }
+  .bizg__head { min-height: 0; }
+}
+@media (max-width: 760px) {
+  .bizg .biz--g3, .bizg .biz--g2 { grid-template-columns: 1fr; }
+}
 
 /* 대표 인사말 */
 .ceo { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px; align-items: center; }
