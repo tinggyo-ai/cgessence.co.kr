@@ -242,7 +242,7 @@
           <span class="sg-browser__url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Servigent · 홈</span>
         </div>
         <img src="../img/servigent/dashboard.webp" width="1920" height="1200"
-             alt="서비전트 홈 화면 — 내 프로필과 결재 대기 수, 사내 소식, 전자결재 현황, 게시판, 출퇴근 시계와 달력, 우리 부서 근무 현황" />
+             alt="서비전트 홈 화면 — 새 메일 · 결재 대기 · 근무일 · 남은 연차, 사내 소식, 전자결재 현황, 프로젝트 내 할 일, 게시판, 출퇴근 시계와 달력, 우리 부서 근무 현황, 연동 서비스" />
       </figure>
       <figure class="sg-phone" aria-hidden="true">
         <img src="../img/servigent/m-approval.webp" width="600" height="1298" alt="" />
@@ -270,7 +270,7 @@
       </div>
       <div class="sg-module">
         <span class="sg-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg></span>
-        <div><div class="sg-module__name">전자결재</div><p class="sg-module__desc">품의 · 지출결의 · 휴가 · 구매 · 출장 양식으로 기안하고, 결재 · 합의 결재선과 참조자를 정합니다. 문서번호가 붙고 승인 · 반려 · 회수 · 재기안이 이력으로 남습니다.</p></div>
+        <div><div class="sg-module__name">전자결재</div><p class="sg-module__desc">품의 · 지출결의 · 휴가 · 구매 · 출장 등 기본 양식 20종으로 기안하고, 결재 · 합의 결재선과 참조자를 정합니다. 문서번호가 붙고 승인 · 반려 · 회수 · 재기안이 이력으로 남습니다.</p></div>
       </div>
       <div class="sg-module">
         <span class="sg-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
@@ -391,7 +391,8 @@
       <p class="section__desc">아래 화면은 모두 서비전트를 그대로 찍은 것입니다. 이름과 문서는 설명을 위한 가상 회사 자료입니다.</p>
     </div>
     <div class="sg-tabs" role="tablist" aria-label="서비전트 화면">
-      <button class="sg-tab" role="tab" id="tab-approval" aria-controls="panel-approval" aria-selected="true">전자결재</button>
+      <button class="sg-tab" role="tab" id="tab-project" aria-controls="panel-project" aria-selected="true">프로젝트</button>
+      <button class="sg-tab" role="tab" id="tab-approval" aria-controls="panel-approval" aria-selected="false" tabindex="-1">전자결재</button>
       <button class="sg-tab" role="tab" id="tab-messenger" aria-controls="panel-messenger" aria-selected="false" tabindex="-1">메신저</button>
       <button class="sg-tab" role="tab" id="tab-attendance" aria-controls="panel-attendance" aria-selected="false" tabindex="-1">근태관리</button>
       <button class="sg-tab" role="tab" id="tab-worklog" aria-controls="panel-worklog" aria-selected="false" tabindex="-1">업무일지</button>
@@ -402,22 +403,35 @@
       <button class="sg-tab" role="tab" id="tab-admin" aria-controls="panel-admin" aria-selected="false" tabindex="-1">관리자</button>
     </div>
 
-    <div class="sg-panel" role="tabpanel" id="panel-approval" aria-labelledby="tab-approval">
+    <div class="sg-panel" role="tabpanel" id="panel-project" aria-labelledby="tab-project">
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/approvals.webp" width="1600" height="1000" loading="lazy" alt="전자결재 내 결재함 — 결재 대기 문서와 내가 올린 문서의 상태" /></figure>
+        <img src="../img/servigent/project.webp" width="1600" height="1000" alt="프로젝트 할 일 보드 — 할 일 · 진행 중 · 완료 칸의 카드와 긴급 · 높음 표시, 마감일과 담당자, 왼쪽에 프로젝트 문서와 함께하는 사람" /></figure>
+      <div>
+        <h3 class="sg-panel__title">프로젝트 할 일 보드</h3>
+        <p class="sg-panel__desc">카드를 끌어 상태를 바꾸고, 누가 무엇을 언제까지 하는지 한눈에 봅니다.</p>
+        <ul class="sg-panel__list">
+          <li>급한 일은 색 띠와 「긴급」, 오늘 마감은 빨간 날짜로</li>
+          <li>카드를 옮기면 함께하는 사람 화면에도 바로 반영</li>
+          <li>보드 · 목록 보기 전환, 사람별로 걸러 보기</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sg-panel" role="tabpanel" id="panel-approval" aria-labelledby="tab-approval" hidden>
+      <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
+        <img src="../img/servigent/approvals.webp" width="1600" height="1000" loading="lazy" alt="전자결재 — 받은 결재(결재 대기 · 예정 · 참조)와 올린 결재(진행 · 임시저장), 자주 쓰는 양식 바로 쓰기" /></figure>
       <div>
         <h3 class="sg-panel__title">내 결재함</h3>
         <p class="sg-panel__desc">내가 결재할 문서와 내가 올린 문서를 한 화면에서 봅니다.</p>
         <ul class="sg-panel__list">
           <li>임시저장 · 진행중 · 승인 · 반려 상태가 문서마다 표시</li>
-          <li>기본 양식 5종 — 품의 · 지출결의 · 휴가 · 구매 · 출장</li>
+          <li>기본 양식 20종 — 품의 · 지출결의 · 휴가 · 구매 · 출장 · 회의록 · 사직서 등</li>
           <li>양식은 관리자가 회사에 맞게 추가 · 수정</li>
         </ul>
       </div>
     </div>
     <div class="sg-panel" role="tabpanel" id="panel-messenger" aria-labelledby="tab-messenger" hidden>
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/messenger.webp" width="1440" height="900" loading="lazy" alt="사내 메신저 — 부서 채널 대화와 안 읽은 수, 채널 멤버의 부서 · 직급, 결재 요청이 오는 서비전트 알림방" /></figure>
+        <img src="../img/servigent/messenger.webp" width="1440" height="900" loading="lazy" alt="사내 메신저 — 채널 목록과 대화, 채널 멤버의 부서 · 직급" /></figure>
       <div>
         <h3 class="sg-panel__title">사내 메신저</h3>
         <p class="sg-panel__desc">그룹웨어 계정 그대로 쓰는 회사 메신저입니다. 따로 사지 않아도 들어 있습니다.</p>
@@ -430,7 +444,7 @@
     </div>
     <div class="sg-panel" role="tabpanel" id="panel-attendance" aria-labelledby="tab-attendance" hidden>
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/attendance.webp" width="1600" height="1000" loading="lazy" alt="관리자 근태 관리 — 날짜 · 부서별 전 직원 출퇴근 시각과 상태, 수정 사유" /></figure>
+        <img src="../img/servigent/attendance.webp" width="1600" height="1000" loading="lazy" alt="관리자 근태 관리 — 오늘 출근 · 지각 · 조퇴 · 휴가 인원과 직원별 출퇴근 시각" /></figure>
       <div>
         <h3 class="sg-panel__title">근태 관리</h3>
         <p class="sg-panel__desc">관리자는 날짜와 부서를 골라 전 직원의 출퇴근을 한 번에 봅니다.</p>
@@ -443,7 +457,7 @@
     </div>
     <div class="sg-panel" role="tabpanel" id="panel-worklog" aria-labelledby="tab-worklog" hidden>
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/worklog.webp" width="1600" height="1000" loading="lazy" alt="주간업무일지 — 요일별 업무, 완료 · 진행 사항, 다음 주 계획" /></figure>
+        <img src="../img/servigent/worklog.webp" width="1600" height="1000" loading="lazy" alt="주간업무일지 — 요일별 업무, 주요 완료 사항, 진행 중 업무, 다음 주 예정" /></figure>
       <div>
         <h3 class="sg-panel__title">업무일지</h3>
         <p class="sg-panel__desc">정해진 칸을 채우면 되는 일일 · 주간 · 월간 일지입니다.</p>
@@ -456,7 +470,7 @@
     </div>
     <div class="sg-panel" role="tabpanel" id="panel-boards" aria-labelledby="tab-boards" hidden>
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/boards.webp" width="1600" height="1000" loading="lazy" alt="게시판 — 공지사항과 자유게시판 글 목록" /></figure>
+        <img src="../img/servigent/boards.webp" width="1600" height="1000" loading="lazy" alt="게시판 — 공지사항과 자유게시판 글을 한 목록에서" /></figure>
       <div>
         <h3 class="sg-panel__title">게시판</h3>
         <p class="sg-panel__desc">회사 공지와 직원들의 이야기를 나눠 둡니다.</p>
@@ -469,7 +483,7 @@
     </div>
     <div class="sg-panel" role="tabpanel" id="panel-org" aria-labelledby="tab-org" hidden>
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/organization.webp" width="1600" height="1000" loading="lazy" alt="조직도 — 부서 목록과 직원의 부서 · 직급 · 메일 · 연락처" /></figure>
+        <img src="../img/servigent/organization.webp" width="1600" height="1000" loading="lazy" alt="조직도 — 부서 상자와 직원 목록의 부서 · 직급 · 담당업무 · 메일 · 내선" /></figure>
       <div>
         <h3 class="sg-panel__title">조직도</h3>
         <p class="sg-panel__desc">새로 온 직원도 누가 어느 부서인지 바로 압니다.</p>
@@ -482,7 +496,7 @@
     </div>
     <div class="sg-panel" role="tabpanel" id="panel-hr" aria-labelledby="tab-hr" hidden>
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/hr.webp" width="1600" height="1000" loading="lazy" alt="인사관리 직원 목록 — 사번 · 부서 · 직급 · 고용형태 · 재직상태 · 입사일" /></figure>
+        <img src="../img/servigent/hr.webp" width="1600" height="1000" loading="lazy" alt="인사관리 직원 목록 — 사번 · 부서 · 직급 · 고용형태 · 재직상태" /></figure>
       <div>
         <h3 class="sg-panel__title">인사관리</h3>
         <p class="sg-panel__desc">직원 정보를 엑셀 대신 한곳에서 관리합니다.</p>
@@ -495,7 +509,7 @@
     </div>
     <div class="sg-panel" role="tabpanel" id="panel-payroll" aria-labelledby="tab-payroll" hidden>
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/payroll.webp" width="1600" height="1000" loading="lazy" alt="월별 급여 목록 — 지급월 · 직원 · 총지급액 · 공제액 · 실지급액 · 지급상태" /></figure>
+        <img src="../img/servigent/payroll.webp" width="1600" height="1000" loading="lazy" alt="월별 급여 목록 — 직원별 총지급 · 공제 · 실지급과 명세서" /></figure>
       <div>
         <h3 class="sg-panel__title">급여관리</h3>
         <p class="sg-panel__desc">달마다 누구에게 얼마를 지급했는지 기록으로 남깁니다.</p>
@@ -508,12 +522,12 @@
     </div>
     <div class="sg-panel" role="tabpanel" id="panel-admin" aria-labelledby="tab-admin" hidden>
       <figure class="sg-browser"><div class="sg-browser__bar" aria-hidden="true"><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span><span class="sg-browser__dot"></span></div>
-        <img src="../img/servigent/admin.webp" width="1600" height="1000" loading="lazy" alt="관리자 시스템 운영 현황 — 전체 직원 · 오늘 출근 · 결재 대기, 최근 공지와 관리자 작업 기록" /></figure>
+        <img src="../img/servigent/admin.webp" width="1600" height="1000" loading="lazy" alt="관리자 홈 — 전체 직원 · 오늘 출근 · 아직 출근 전 · 결재 진행 중, 저장 공간과 최근 관리자 작업 기록" /></figure>
       <div>
         <h3 class="sg-panel__title">관리자</h3>
         <p class="sg-panel__desc">회사 운영 설정을 한 메뉴에서 합니다.</p>
         <ul class="sg-panel__list">
-          <li>오늘 출근 · 결재 대기 · 전체 직원 현황</li>
+          <li>전체 직원 · 오늘 출근 · 아직 출근 전 · 결재 진행 중</li>
           <li>사용자 · 부서 · 권한 · 결재 양식 · 게시판 설정</li>
           <li>누가 무엇을 바꿨는지 관리자 작업 기록</li>
         </ul>
@@ -526,12 +540,28 @@
 <section class="section">
   <div class="container">
     <div class="sg-row">
-      <div class="sg-row__media sg-attend">
-        <img class="sg-shot" src="../img/servigent/z-att-clock.webp" width="520" height="490" loading="lazy" alt="홈 화면 출퇴근 칸 — 현재 시각, 출근 08:47 · 근무 중, 출근 · 퇴근 단추" />
-        <img class="sg-shot" src="../img/servigent/z-att-team.webp" width="520" height="495" loading="lazy" alt="홈 화면 우리 부서 칸 — 4명 중 3명 근무 중, 사람마다 근무 중 · 지각 · 출근 전 상태" />
+      <div class="sg-row__media">
+        <img class="sg-shot" src="../img/servigent/z-project.webp" width="1270" height="1340" loading="lazy" alt="프로젝트 현황판 — 진행률과 남은 기간, 할 일 보드, 2주 일정표, 지금 함께 있는 사람과 실시간 활동" />
       </div>
       <div>
-        <div class="sg-row__no">01 · 근태</div>
+        <div class="sg-row__no">01 · 프로젝트</div>
+        <h3 class="sg-row__title">팀 일은 보드 하나에,<br/>진행 상황은 현황판에</h3>
+        <p class="sg-row__desc">프로젝트마다 할 일 보드 · 일정 · 문서 · 함께하는 사람이 한곳에 모입니다. 현황판을 열면 진행률과 남은 기간, 2주 일정, 지금 누가 무엇을 하고 있는지가 한 화면에 보입니다.</p>
+        <ul class="sg-panel__list">
+          <li>할 일은 카드로 — 담당 · 마감일 · 중요도 · 댓글</li>
+          <li>회의록 · 기획 문서는 여러 사람이 동시에 함께 쓰기</li>
+          <li>회사 전체 프로젝트를 단계 · 진행률 · 마감 지남으로 한 표에</li>
+          <li>프로젝트 도구를 따로 사지 않아도 그룹웨어 안에서</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sg-row sg-row--flip">
+      <div class="sg-row__media sg-attend">
+        <img class="sg-shot" src="../img/servigent/z-att-clock.webp" width="312" height="381" loading="lazy" alt="홈 화면 출퇴근 칸 — 현재 시각, 출근 08:52 · 근무 중, 출근 · 퇴근 단추와 [연장근무], 18:00 자동 퇴근 안내" />
+        <img class="sg-shot" src="../img/servigent/z-att-team.webp" width="326" height="314" loading="lazy" alt="홈 화면 우리 부서 칸 — 4명 중 2명 근무 중, 사람마다 근무 중 · 출근 전 · 지각 상태" />
+      </div>
+      <div>
+        <div class="sg-row__no">02 · 근태</div>
         <h3 class="sg-row__title">출근은 단추 하나,<br/>월말 집계는 저절로</h3>
         <p class="sg-row__desc">로그인하면 홈 화면 오른쪽에 출퇴근 시계가 있습니다. 누르는 순간 시각이 기록되고, 회사가 정한 출근 시각을 넘기면 지각으로 표시됩니다.</p>
         <ul class="sg-panel__list">
@@ -542,12 +572,12 @@
         </ul>
       </div>
     </div>
-    <div class="sg-row sg-row--flip">
+    <div class="sg-row">
       <div class="sg-row__media">
         <img class="sg-shot" src="../img/servigent/z-approval.webp" width="1100" height="1147" loading="lazy" alt="결재 문서 상세 — 출장신청서 내용, 결재자 대기 상태의 결재 이력, 의견을 남기고 승인 · 반려" />
       </div>
       <div>
-        <div class="sg-row__no">02 · 전자결재</div>
+        <div class="sg-row__no">03 · 전자결재</div>
         <h3 class="sg-row__title">올리는 순간<br/>결재자의 결재함으로</h3>
         <p class="sg-row__desc">결재를 올릴 때 결재선(결재 · 합의)과 참조자를 정하면, 차례가 된 사람의 결재함과 홈 화면 결재 대기 수에 바로 잡힙니다. 승인 · 반려와 의견, 처리 시각은 문서 아래 결재 이력에 남습니다.</p>
         <ul class="sg-panel__list">
@@ -558,12 +588,12 @@
         </ul>
       </div>
     </div>
-    <div class="sg-row">
+    <div class="sg-row sg-row--flip">
       <div class="sg-row__media">
-        <img class="sg-shot" src="../img/servigent/z-payroll.webp" width="1200" height="489" loading="lazy" alt="급여관리 요약 — 급여 대상자, 총 지급액, 총 공제액, 실 지급액, 미확정 · 지급완료 인원" />
+        <img class="sg-shot" src="../img/servigent/z-payroll.webp" width="1270" height="472" loading="lazy" alt="월급여 등록의 공제 항목 — 국민연금 · 건강보험 · 장기요양보험 · 고용보험 · 지방소득세가 「자동」으로 계산되고, 아래에 실 지급액" />
       </div>
       <div>
-        <div class="sg-row__no">03 · 인사 · 급여</div>
+        <div class="sg-row__no">04 · 인사 · 급여</div>
         <h3 class="sg-row__title">인사 · 급여까지<br/>같은 그룹웨어 안에서</h3>
         <p class="sg-row__desc">직원 정보, 근로계약, 인사 변동, 연봉 기준과 월별 급여를 그룹웨어 안에 기록합니다. 이 메뉴는 관리자와 인사 · 급여 담당 권한이 있는 사람에게만 열립니다.</p>
         <ul class="sg-panel__list">
@@ -575,12 +605,12 @@
         </ul>
       </div>
     </div>
-    <div class="sg-row sg-row--flip">
+    <div class="sg-row">
       <div class="sg-row__media">
         <img class="sg-shot" src="../img/servigent/z-pcapp.webp" width="1600" height="838" loading="lazy" alt="서비전트 PC 앱 — 그룹웨어 큰 창과 화면 오른쪽의 세로로 긴 메신저 창" />
       </div>
       <div>
-        <div class="sg-row__no">04 · 메신저 · PC 앱</div>
+        <div class="sg-row__no">05 · 메신저 · PC 앱</div>
         <h3 class="sg-row__title">메신저는 바탕화면 오른쪽에,<br/>그룹웨어는 큰 창으로</h3>
         <p class="sg-row__desc">Windows PC 에 서비전트 PC 앱을 설치하면 메신저 창이 화면 오른쪽에 늘 떠 있고, [그룹웨어]를 누르면 그룹웨어가 큰 창으로 열립니다. 설치 파일에 우리 회사 주소가 들어 있어 설치하면 바로 우리 회사에 연결됩니다.</p>
         <ul class="sg-panel__list">
@@ -603,12 +633,12 @@
       <ul class="sg-panel__list" style="margin-top:26px">
         <li>따로 앱을 설치하지 않고 브라우저로</li>
         <li>홈 화면 · 결재 · 근태 · 게시판 · 메신저를 휴대폰에서</li>
-        <li>결재 요청 · 공지를 휴대폰 알림으로</li>
+        <li>결재 요청 · 공지를 휴대폰 알림으로(아이폰은 홈 화면에 추가한 뒤)</li>
         <li>PC에서 하던 일을 휴대폰에서 이어서</li>
       </ul>
     </div>
     <div class="sg-mobile__phones">
-      <figure class="sg-phone"><img src="../img/servigent/m-dashboard.webp" width="600" height="1298" loading="lazy" alt="휴대폰 홈 화면 — 내 프로필, 결재 대기 3건, 바로가기" /></figure>
+      <figure class="sg-phone"><img src="../img/servigent/m-dashboard.webp" width="600" height="1299" loading="lazy" alt="휴대폰 홈 화면 — 새 메일 · 결재 대기 · 근무일 · 남은 연차와 출퇴근 · 연장근무 단추" /></figure>
       <figure class="sg-phone"><img src="../img/servigent/m-approval.webp" width="600" height="1298" loading="lazy" alt="휴대폰 결재 문서 — 출장 신청 내용과 결재 이력" /></figure>
     </div>
   </div>
@@ -750,7 +780,7 @@
       </details>
       <details>
         <summary>결재 양식을 우리 회사에 맞게 바꿀 수 있나요?</summary>
-        <p>기본으로 품의서 · 지출결의서 · 휴가신청서 · 구매요청서 · 출장신청서 5종이 들어 있고, 관리자가 양식을 추가하거나 고칠 수 있습니다.</p>
+        <p>품의서 · 지출결의서 · 휴가신청서 · 구매요청서 · 출장신청서 · 회의록 · 연장 · 휴일근무 신청서 · 경조금 신청서 · 사직서 등 기본 양식 20종이 들어 있고, 관리자가 양식을 추가하거나 고칠 수 있습니다.</p>
       </details>
       <details>
         <summary>직원이 퇴사하면 어떻게 하나요?</summary>
