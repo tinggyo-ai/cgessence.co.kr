@@ -73,7 +73,7 @@
     <span class="eyebrow">SERVIT · 자산관리 ERP</span>
     <h1 class="pd-hero__title">구매부터 감가상각까지,<br/>자산의 <em>처음과 끝</em>을 한곳에서</h1>
     <p class="pd-hero__desc">
-      구매 요청과 발주, 입고와 지급, 감가상각과 월 마감, 라이선스 · 계약 · 소모품 · 재고 실사까지 —
+      구매 요청과 발주, 입고와 지급, 감가상각과 월 마감, 세금계산서 · 부가세, 라이선스 · 계약 · 소모품 · 재고 실사, 퇴사자 장비 회수까지 —
       회사 자산이 거치는 모든 단계를 하나의 화면에 모았습니다. 입고하면 자산이 저절로 등록되고, 장부가도 함께 계산됩니다.
     </p>
     <div class="pd-hero__actions">
@@ -81,7 +81,7 @@
       <a href="#screens" class="btn btn--ghost">실제 화면 보기</a>
     </div>
     <div class="pd-hero__chips" aria-label="들어 있는 기능">
-      <span>자산 대장</span><span>구매 · 발주 · 입고</span><span>감가상각</span><span>예산 · TCO</span><span>라이선스</span><span>유지보수 · 계약</span><span>소모품 · 실사</span><span>보고서</span>
+      <span>자산 대장</span><span>구매 · 발주 · 입고</span><span>감가상각</span><span>예산 · TCO</span><span>라이선스</span><span>유지보수 · 계약</span><span>소모품 · 실사</span><span>세금계산서</span><span>퇴사 회수</span><span>보고서</span>
     </div>
     <div class="pd-stage">
       <figure class="pd-browser">
@@ -105,7 +105,7 @@
     <div class="section__head section__head--center">
       <span class="eyebrow acc">ALL IN ONE</span>
       <h2 class="section__title">엑셀 대장 여러 개가 하던 일을<br/>하나의 ERP로</h2>
-      <p class="section__desc">자산을 사고, 나눠 주고, 상각하고, 정리하는 일까지 아홉 가지 기능이 서로 이어져 있습니다.</p>
+      <p class="section__desc">자산을 사고, 나눠 주고, 상각하고, 회수하고, 정리하는 일까지 모든 기능이 서로 이어져 있습니다.</p>
     </div>
     <div class="pd-modules">
       <div class="pd-module">
@@ -138,11 +138,23 @@
       </div>
       <div class="pd-module">
         <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 17h4v4h-4"/></svg></span>
-        <div><div class="pd-module__name">QR 라벨 · 재고 실사</div><p class="pd-module__desc">자산번호와 QR이 든 라벨을 인쇄해 붙이고, 실사 때 리더기로 읽어 그 자리에서 확인합니다.</p></div>
+        <div><div class="pd-module__name">QR 라벨 · 재고 실사</div><p class="pd-module__desc">자산번호와 QR이 든 라벨을 A4 라벨지나 라벨 프린터 규격에 맞춰 인쇄해 붙이고, 실사 때 리더기로 읽어 그 자리에서 확인합니다.</p></div>
       </div>
       <div class="pd-module">
         <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></span>
         <div><div class="pd-module__name">보고서</div><p class="pd-module__desc">자산 종합 현황, 부서별, 노후 · 교체 대상, 연도별 추이를 보고 엑셀로 내려받습니다.</p></div>
+      </div>
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/><path d="M15.5 17.5l1.5 1.5 3-3"/></svg></span>
+        <div><div class="pd-module__name">세금계산서 · 부가세</div><p class="pd-module__desc">매출 계산서를 작성해 홈택스 일괄발급 양식을 채우고, 발급 결과로 승인번호를 맞춥니다. 매입 계산서는 발주와 저절로 대조하고, 과세기간별 부가세를 요약합니다.</p></div>
+      </div>
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2"/><path d="M15 15l3 3 4-4"/></svg></span>
+        <div><div class="pd-module__name">퇴사 회수</div><p class="pd-module__desc">퇴사 처리하면 그 사람이 가진 자산 · 라이선스가 회수할 일로 올라오고, 반납과 회수 확인서 인쇄까지 한 번에. 못 받은 것은 매일 알림 메일로 챙깁니다.</p></div>
+      </div>
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+        <div><div class="pd-module__name">결재 · 알림</div><p class="pd-module__desc">구매는 금액 구간별 결재선으로 승인하고(본인 결재는 막힘), 결재자인 임직원은 메일 링크로 승인 · 반려합니다. 챙길 일은 매일 알림 메일로 옵니다.</p></div>
       </div>
     </div>
   </div>
@@ -187,6 +199,18 @@
         <div class="pd-compare__before">출력한 목록을 들고 다니며 하나씩 체크합니다</div>
         <div class="pd-compare__arrow">→</div>
         <div class="pd-compare__after">QR 라벨을 리더기로 읽으면 확인 처리되고, 남은 자산이 바로 보입니다</div>
+      </div>
+      <div class="pd-compare__row">
+        <div class="pd-compare__what">퇴사자 장비</div>
+        <div class="pd-compare__before">퇴사한 사람의 노트북 · 라이선스를 몇 달 뒤에야 찾습니다</div>
+        <div class="pd-compare__arrow">→</div>
+        <div class="pd-compare__after">퇴사 처리하면 가진 자산 · 라이선스가 바로 회수할 일로 올라오고, 회수 확인서까지 남깁니다</div>
+      </div>
+      <div class="pd-compare__row">
+        <div class="pd-compare__what">세금계산서</div>
+        <div class="pd-compare__before">발주와 계산서 금액을 엑셀로 맞춰 보고, 발급 기한을 놓칩니다</div>
+        <div class="pd-compare__arrow">→</div>
+        <div class="pd-compare__after">매입 계산서는 발주와 저절로 대조되고, 매출 계산서 발급 기한(다음 달 10일)을 미리 알려 줍니다</div>
       </div>
     </div>
   </div>
@@ -394,6 +418,7 @@
       <ul class="pd-panel__list" style="margin-top:26px">
         <li>따로 앱을 설치하지 않고 브라우저로</li>
         <li>홈 요약 · 처리할 일 · 자산 정보를 휴대폰에서</li>
+        <li>표는 카드로, 실사 스캔 칸은 맨 위에</li>
         <li>PC와 같은 계정 · 같은 권한</li>
       </ul>
     </div>
@@ -430,6 +455,7 @@
           <li>구매 요청 · 발주 · 입고 검수</li>
           <li>라이선스 할당 · 유지보수 기록</li>
           <li>소모품 입출고와 재고 실사</li>
+          <li>퇴사자 자산 · 라이선스 회수</li>
         </ul>
       </div>
       <div class="plan plan--acc">
@@ -440,6 +466,7 @@
           <li>감가상각 월 마감</li>
           <li>계정 · 권한과 회사 설정</li>
           <li>감사 로그 확인</li>
+          <li>세금계산서 발급 · 매입 대조 확인</li>
         </ul>
       </div>
     </div>
@@ -467,7 +494,7 @@
       <div class="card">
         <div class="card__icon card__icon--acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
         <h3 class="card__title">기록이 남습니다</h3>
-        <p class="card__desc">누가 언제 무엇을 바꿨는지 감사 로그로 남고, 자산마다 등록부터 지급 · 이동 · 처분까지의 이력이 쌓입니다.</p>
+        <p class="card__desc">누가 언제 무엇을 바꿨는지 감사 로그로 남고, 자산마다 등록부터 지급 · 이동 · 처분까지의 이력이 쌓입니다. 자료는 날마다 자동으로 백업됩니다.</p>
       </div>
     </div>
   </div>
@@ -500,11 +527,19 @@
     <div class="pd-faq">
       <details>
         <summary>전 직원이 로그인해서 쓰는 프로그램인가요?</summary>
-        <p>아니요. 자산 · 구매 · 재무 담당자가 쓰는 관리용 ERP입니다. 로그인 계정은 조회 전용 · 부관리자 · 마스터 관리자로 나뉘고, 임직원은 자산을 지급받는 사람으로 등록만 됩니다.</p>
+        <p>아니요. 자산 · 구매 · 재무 담당자가 쓰는 관리용 ERP입니다. 로그인 계정은 조회 전용 · 부관리자 · 마스터 관리자로 나뉘고, 임직원은 자산을 지급받는 사람으로 등록만 됩니다. 서비전트 안에서 쓰면 직원은 그룹웨어에서 「내 자산」을 확인합니다.</p>
       </details>
       <details>
         <summary>지금 쓰는 엑셀 대장을 옮길 수 있나요?</summary>
-        <p>네. 등록 양식을 내려받아 지금의 자산 대장 · 라이선스 목록 · 임직원 명단을 채워 올리면 한 번에 들어갑니다.</p>
+        <p>네. 등록 양식을 내려받아 지금의 자산 대장 · 라이선스 목록 · 임직원 명단을 채워 올리면 한 번에 들어갑니다. 직접 옮기시면 무료이고, 맡기시면 견적을 드립니다.</p>
+      </details>
+      <details>
+        <summary>그룹웨어(서비전트)를 쓰고 있는데, 함께 쓸 수 있나요?</summary>
+        <p>네. 서비전트를 쓰는 회사는 자산관리를 추가 상품으로 더해 그룹웨어 안에서 바로 씁니다. 한 번 로그인으로 들어가고 직원 명단은 그룹웨어 것을 그대로 쓰며, 퇴사 처리하면 회수 알림이 옵니다. 직원은 「내 자산」을 보고, 구매요청서를 전자결재로 올리면 구매 요청으로 이어집니다. 담당자 계정 값은 단독 서비트와 같습니다.</p>
+      </details>
+      <details>
+        <summary>세금계산서를 국세청에 바로 발급하나요?</summary>
+        <p>국세청 전송은 홈택스에서 합니다. 서비트는 홈택스 일괄발급 엑셀을 채워 드리고, 발급 결과를 올리면 승인번호를 맞춰 기록합니다. 매입은 홈택스 매입 목록을 올리면 발주와 대조하고, 못 받은 계산서나 금액이 다른 건을 알려 줍니다.</p>
       </details>
       <details>
         <summary>감가상각은 어떤 방식으로 계산하나요?</summary>
