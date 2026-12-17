@@ -453,6 +453,16 @@ h1, h2, h3 { color: var(--navy); letter-spacing: -0.02em; line-height: 1.32; }
 .bizg__title { font-size: 1.32rem; font-weight: 800; color: #fff; letter-spacing: -0.02em; }
 .bizg__desc { margin-top: 4px; font-size: 0.95rem; color: rgba(255,255,255,0.6); }
 .bizg .biz { flex: 1; }
+/* 12-17 서비전트 업무 세트(기본 포함 · 더하기) — 01 묶음 카드 아래 한 띠 */
+.bizset { margin-top: 18px; padding: 16px 22px; border: 1px solid rgba(255,255,255,0.14); border-radius: 14px; background: rgba(255,255,255,0.04); display: flex; flex-direction: column; gap: 10px; }
+.bizset__row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+.bizset__label { flex: 0 0 auto; min-width: 128px; font-size: 0.85rem; font-weight: 800; color: #7cc4ff; letter-spacing: -0.01em; }
+.bizset__row--plus .bizset__label { color: rgba(255,255,255,0.6); }
+.bizset__items { display: flex; flex-wrap: wrap; gap: 6px 8px; }
+.bizset__items span { padding: 5px 12px; border-radius: 999px; background: rgba(124,196,255,0.14); color: #fff; font-size: 0.86rem; font-weight: 600; }
+.bizset__row--plus .bizset__items span { background: transparent; border: 1px dashed rgba(255,255,255,0.3); color: rgba(255,255,255,0.85); }
+.bizset__note { margin-left: auto; font-size: 0.82rem; color: rgba(255,255,255,0.5); }
+@media (max-width: 760px) { .bizset__note { margin-left: 0; } }
 .bizg .biz--g3 { grid-template-columns: repeat(3, 1fr); }
 .bizg .biz--g2 { grid-template-columns: repeat(2, 1fr); }
 .bizg .biz--g1 { grid-template-columns: 1fr; }
