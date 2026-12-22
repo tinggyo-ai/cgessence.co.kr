@@ -466,6 +466,17 @@ h1, h2, h3 { color: var(--navy); letter-spacing: -0.02em; line-height: 1.32; }
 .bizg .biz--g3 { grid-template-columns: repeat(3, 1fr); }
 .bizg .biz--g2 { grid-template-columns: repeat(2, 1fr); }
 .bizg .biz--g1 { grid-template-columns: 1fr; }
+/* 04 회사 PC 통합 보안(12-23): 서비쉴드 카드 1칸 + 기능 세 묶음 2칸 — 상세 페이지가 없어 기능을 카드 옆에 펼친다 */
+.bizsec { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.bizsec__panel { grid-column: span 2; }
+.bizsec .biz__card { min-height: 360px; padding: 32px 28px; }
+.bizsec .biz__name { font-size: 1.7rem; }
+.bizsec__panel { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 28px 30px; border: 1px solid rgba(255,255,255,0.14); border-radius: 20px; background: rgba(255,255,255,0.04); }
+.bizsec__cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.bizsec__col { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.bizsec__col b { padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.14); font-size: 1rem; font-weight: 800; color: #7cc4ff; }
+.bizsec__col span { font-size: 0.92rem; line-height: 1.5; color: rgba(255,255,255,0.82); word-break: keep-all; }
+.bizsec__note { font-size: 0.88rem; line-height: 1.6; color: rgba(255,255,255,0.55); word-break: keep-all; }
 @media (max-width: 1024px) {
   .bizg { grid-template-columns: 1fr; gap: 44px; }
   .bizg__group--3, .bizg__group--2 { grid-column: auto; }
@@ -473,6 +484,15 @@ h1, h2, h3 { color: var(--navy); letter-spacing: -0.02em; line-height: 1.32; }
 }
 @media (max-width: 760px) {
   .bizg .biz--g3, .bizg .biz--g2 { grid-template-columns: 1fr; }
+}
+@media (max-width: 1024px) {
+  .bizsec { grid-template-columns: 1fr 1fr; }
+  .bizsec__panel { grid-column: auto; }
+  .bizsec__cols { grid-template-columns: 1fr; gap: 18px; }
+}
+@media (max-width: 760px) {
+  .bizsec { grid-template-columns: 1fr; }
+  .bizsec__panel { padding: 24px 22px; }
 }
 
 /* 대표 인사말 */
