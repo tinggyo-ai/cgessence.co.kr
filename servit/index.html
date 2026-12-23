@@ -13,7 +13,7 @@
   <link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=1" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="../css/site.css?v=10" />
-  <link rel="stylesheet" href="../css/product.css?v=4" />
+  <link rel="stylesheet" href="../css/product.css?v=5" />
   <style>
     /* 서비트 — 다른 제품 페이지와 구별되도록 짙은 주황(구매 · 재고의 색). 화면 캡처는 가상 회사 데이터로 찍었다. */
     :root { --acc: #b4510c; --acc-deep: #8c3e09; --acc-soft: #fdf0e6; --acc-line: #e9e2db; }
@@ -160,7 +160,7 @@
       </div>
       <div class="pd-module">
         <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
-        <div><div class="pd-module__name">결재 · 알림</div><p class="pd-module__desc">구매는 금액 구간별 결재선으로 승인하고(본인 결재는 막힘), 결재자인 임직원은 메일 링크로 승인 · 반려합니다. 챙길 일은 매일 알림 메일로 옵니다.</p></div>
+        <div><div class="pd-module__name">결재 · 알림</div><p class="pd-module__desc">구매는 금액 구간별 결재선으로 승인하고(본인 결재는 막힘), 결재자인 임직원은 메일 링크로도 승인 · 반려합니다(서비트만 따로 쓰실 때). 챙길 일은 매일 알림 메일로 옵니다.</p></div>
       </div>
     </div>
   </div>
@@ -262,7 +262,7 @@
         <p class="pd-panel__desc">부서의 구매 요청을 받아 승인하고, 승인된 요청은 발주로 이어집니다.</p>
         <ul class="pd-panel__list">
           <li>승인 대기 · 승인 · 반려 · 발주 상태별 목록</li>
-          <li>승인 · 반려는 마스터 관리자만</li>
+          <li>승인 · 반려는 회사가 정한 결재선대로(기본은 마스터 관리자)</li>
           <li>요청 부서 · 금액 · 희망 납기를 한 줄에</li>
         </ul>
       </div>
@@ -405,7 +405,7 @@
         <h3 class="pd-row__title">라벨 한 장으로<br/>실사가 빨라집니다</h3>
         <p class="pd-row__desc">자산을 골라 자산번호와 QR 코드가 든 라벨을 A4 용지에 맞춰 인쇄합니다. 실사 때는 리더기로 라벨을 읽어 바로 확인하고, 휴대폰으로 QR을 찍으면 그 자산 화면이 열립니다.</p>
         <ul class="pd-panel__list">
-          <li>작게(3열) · 크게(2열) 두 가지 크기</li>
+          <li>라벨지 · 라벨 프린터 규격에 맞춰 인쇄</li>
           <li>실사 진행률과 미확인 자산</li>
           <li>휴대폰으로 찍어 자산 정보 열기</li>
         </ul>
@@ -490,12 +490,12 @@
       <div class="card">
         <div class="card__icon card__icon--acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
         <h3 class="card__title">권한은 서버에서 확인합니다</h3>
-        <p class="card__desc">조회 전용 계정은 아무것도 바꿀 수 없고, 승인 · 마감 · 계정 관리는 마스터 관리자만 합니다. 화면이 아니라 서버에서 막습니다.</p>
+        <p class="card__desc">조회 전용 계정은 아무것도 바꿀 수 없고, 구매 승인은 정해진 결재자만, 마감 · 계정 관리는 마스터 관리자만 합니다. 화면이 아니라 서버에서 막습니다.</p>
       </div>
       <div class="card">
         <div class="card__icon card__icon--acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
         <h3 class="card__title">비밀번호를 지킵니다</h3>
-        <p class="card__desc">비밀번호는 되돌릴 수 없는 방식(해시)으로 저장합니다. 로그인 실패가 반복되면 10분 동안 시도를 막고, 30분 동안 쓰지 않으면 저절로 로그아웃됩니다.</p>
+        <p class="card__desc">비밀번호는 되돌릴 수 없는 방식(해시)으로 저장합니다. 비밀번호를 5번 연속 틀리면 30분 동안 로그인을 막고, 30분 동안 쓰지 않으면 저절로 로그아웃됩니다.</p>
       </div>
       <div class="card">
         <div class="card__icon card__icon--acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>

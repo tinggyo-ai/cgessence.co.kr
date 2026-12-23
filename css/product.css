@@ -138,7 +138,7 @@
       .pd-compare__before::before { content: "지금 · "; font-weight: 700; }
       .pd-compare__arrow { display: none; }
       .pd-compare__after { padding: 12px 20px 18px !important; background: #fff; }
-      .pd-compare__after::before { content: "서비전트 · "; color: var(--acc); font-weight: 800; margin-right: 4px; white-space: nowrap; }
+      .pd-compare__after::before { content: "도입 후 · "; color: var(--acc); font-weight: 800; margin-right: 4px; white-space: nowrap; }
       .pd-tabs { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding-bottom: 6px; margin-left: -24px; margin-right: -24px; padding-left: 24px; padding-right: 24px; }
       .pd-tab { flex: none; }
       .pd-row__media { padding: 18px; }
