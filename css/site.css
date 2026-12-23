@@ -472,7 +472,7 @@ h1, h2, h3 { color: var(--navy); letter-spacing: -0.02em; line-height: 1.32; }
 .bizsec .biz__card { min-height: 360px; padding: 32px 28px; }
 .bizsec .biz__name { font-size: 1.7rem; }
 .bizsec__panel { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 28px 30px; border: 1px solid rgba(255,255,255,0.14); border-radius: 20px; background: rgba(255,255,255,0.04); }
-.bizsec__cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.bizsec__cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px 30px; }
 .bizsec__col { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .bizsec__col b { padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.14); font-size: 1rem; font-weight: 800; color: #7cc4ff; }
 .bizsec__col span { font-size: 0.92rem; line-height: 1.5; color: rgba(255,255,255,0.82); word-break: keep-all; }
