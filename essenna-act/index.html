@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>에센나 Act — 근거 조문을 붙여 답하는 기업 법률 도우미</title>
+  <meta name="description" content="인사 · 계약 · 세금 · 안전, 회사 일을 하다 법이 궁금할 때 물어보세요. 현행 법령과 판례를 PC 안에서 먼저 찾고, 찾은 조문을 근거로 답합니다. 30일 무료 체험." />
+  <meta property="og:title" content="에센나 Act — 근거 조문을 붙여 답하는 기업 법률 도우미" />
+  <meta property="og:description" content="법을 찾는 시간은 줄이고, 답에는 근거 조문을 붙였습니다. CGEssence의 기업 법률 도우미." />
+  <meta property="og:url" content="https://cgessence.co.kr/essenna-act/" />
+  <link rel="icon" type="image/png" href="../img/favicon.png?v=1" />
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=1" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="stylesheet" href="../css/site.css?v=13" />
+  <link rel="stylesheet" href="../css/product.css?v=5" />
+  <style>
+    /* 에센나 Act — 앱과 같은 남색 · 금색. 틀은 product.css */
+    :root { --acc: #1c2b5a; --acc-deep: #131d40; --acc-soft: #eef1f9; --acc-line: #cdd5ea; --gold: #a8843c; }
+    .pd-hero { background: radial-gradient(1100px 520px at 50% -8%, rgba(28,43,90,0.10), transparent 70%), linear-gradient(#f5f6fb, #fff 62%); }
+    .pd-hero__title em { font-style: normal; color: var(--gold); }
+    .pd-row__media { background: linear-gradient(150deg, #e9edf7, #f8f7f3); }
+    .series-note { margin-top: 18px; font-size: 0.9rem; color: var(--ghost); }
+    .series-note a { color: var(--acc); font-weight: 600; }
+    .series-note a:hover { text-decoration: underline; }
+    .act-hero { display: flex; justify-content: center; align-items: center; gap: 18px; max-width: 1080px; margin: 56px auto 0; }
+    .act-hero img { display: block; width: 30%; height: auto; filter: drop-shadow(0 24px 40px rgba(13,36,73,0.28)); }
+    .act-hero__main { position: relative; z-index: 1; width: 36% !important; }
+    .act-shot { display: block; width: 100%; max-width: 400px; height: auto; margin: 0 auto; filter: drop-shadow(0 18px 34px rgba(13,36,73,0.24)); }
+    /* 분야 */
+    .act-fields { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+    .act-field { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 18px; }
+    .act-field b { display: block; font-size: 1.06rem; color: var(--acc); }
+    .act-field span { display: block; margin-top: 8px; font-size: 0.88rem; line-height: 1.6; color: var(--muted); }
+    /* 하는 일 · 하지 않는 일 */
+    .act-lines { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .act-line { border: 1px solid var(--line); border-radius: var(--radius); padding: 32px 34px; background: #fff; }
+    .act-line--do { background: var(--acc-soft); border-color: var(--acc-line); }
+    .act-line h3 { font-size: 1.2rem; color: var(--navy); }
+    .act-line ul { list-style: none; margin: 18px 0 0; padding: 0; display: grid; gap: 12px; }
+    .act-line li { position: relative; padding-left: 26px; line-height: 1.6; }
+    .act-line li::before { content: "✓"; position: absolute; left: 0; font-weight: 800; color: var(--acc); }
+    .act-line--not li::before { content: "–"; color: var(--gold); }
+    .act-notice { margin-top: 24px; padding: 18px 22px; border-radius: 12px; background: #fbf8f0; border: 1px solid #ebdfc3; color: #5b4a20; font-size: 0.95rem; line-height: 1.7; }
+    .btn--acc { white-space: nowrap; }
+    @media (max-width: 1000px) { .act-fields { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 760px) {
+      .act-fields { grid-template-columns: 1fr 1fr; gap: 10px; }
+      .act-field { padding: 16px 14px; }
+      .act-lines { grid-template-columns: 1fr; }
+      .act-line { padding: 24px 22px; }
+      .act-hero { margin-top: 36px; }
+      .act-hero img:not(.act-hero__main) { display: none; }
+      .act-hero__main { width: 88% !important; max-width: 360px; margin: 0; }
+    }
+  </style>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="../" class="nav__brand">
+      <img src="../img/logo-symbol.png?v=1" alt="" class="nav__brand-logo"/>
+      <span class="brand-name"><b>CG</b>Essence</span>
+    </a>
+    <ul class="nav__links">
+      <li><a href="../" class="nav__link">회사 소개</a></li>
+      <li class="nav__dd"><a href="../#ai-groupware" class="nav__link">AI 그룹웨어</a>
+        <div class="nav__menu">
+          <a href="../servigent/">서비전트 <span>그룹웨어</span></a>
+          <a href="../servit/">서비트 <span>자산관리</span></a>
+          <a href="../servim/">서빔 <span>메신저</span></a>
+        </div></li>
+      <li class="nav__dd"><a href="../#ai-itsm" class="nav__link">AI ITSM</a>
+        <div class="nav__menu">
+          <a href="../serviq/">서비큐 <span>IT 서비스데스크</span></a>
+        </div></li>
+      <li class="nav__dd"><a href="../#ai-chatbot" class="nav__link nav__link--on">AI 챗봇</a>
+        <div class="nav__menu">
+          <a href="../essenna-b/">에센나B <span>기업</span></a>
+          <a href="./" class="on">에센나 Act <span>법률</span></a>
+          <a href="../essenna/">에센나S <span>학원</span></a>
+        </div></li>
+      <li class="nav__dd"><a href="../#pc-security" class="nav__link">PC 보안</a>
+        <div class="nav__menu">
+          <a href="../servishield/">서비쉴드 <span>PC 통합 보안</span></a>
+        </div></li>
+      <li><a href="#contact" class="nav__link nav__link--cta">도입 문의</a></li>
+    </ul>
+    <button class="nav__hamburger" id="navToggle" aria-label="메뉴 열기">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="nav__mobile">
+    <a href="../" class="nav__link">회사 소개</a>
+    <span class="nav__group">AI 그룹웨어 시스템</span>
+    <a href="../servigent/" class="nav__link nav__link--sub">서비전트 그룹웨어</a>
+    <a href="../servit/" class="nav__link nav__link--sub">서비트 자산관리</a>
+    <a href="../servim/" class="nav__link nav__link--sub">서빔 메신저</a>
+    <span class="nav__group">AI ITSM 자동화 시스템</span>
+    <a href="../serviq/" class="nav__link nav__link--sub">서비큐 IT 서비스데스크</a>
+    <span class="nav__group">AI 자동화 챗봇</span>
+    <a href="../essenna-b/" class="nav__link nav__link--sub">에센나B 기업</a>
+    <a href="./" class="nav__link nav__link--sub">에센나 Act 법률</a>
+    <a href="../essenna/" class="nav__link nav__link--sub">에센나S 학원</a>
+    <span class="nav__group">회사 PC 통합 보안</span>
+    <a href="../servishield/" class="nav__link nav__link--sub">서비쉴드 PC 통합 보안</a>
+    <a href="#contact" class="nav__link">도입 문의</a>
+  </div>
+</nav>
+
+<!-- ═══ 히어로 ═══ -->
+<header class="pd-hero">
+  <div class="container">
+    <span class="eyebrow">ESSENNA ACT · 기업 법률 도우미</span>
+    <h1 class="pd-hero__title">법을 찾는 시간은 줄이고,<br/>답에는 <em>근거 조문</em>을 붙였습니다</h1>
+    <p class="pd-hero__desc">
+      인사 · 계약 · 세금 · 안전, 회사 일을 하다 법이 궁금할 때 물어보세요.
+      현행 법령과 판례를 PC 안에서 먼저 찾고, 찾은 조문을 근거로 답합니다.
+    </p>
+    <div class="pd-hero__actions">
+      <a href="https://cgessence-pay.fly.dev/checkout/essenna-act" class="btn btn--acc">30일 무료 체험</a>
+      <a href="#screens" class="btn btn--ghost">실제 화면 보기</a>
+    </div>
+    <div class="pd-hero__chips" aria-label="들어 있는 기능">
+      <span>분야별 AI 10종</span><span>현행 법령 5,689건</span><span>판례 132,851건</span><span>행정규칙 22,810건</span><span>근거 조문 원문 보기</span><span>계약서 · 규정 견주기</span><span>서비전트 그룹웨어 연결</span><span>Windows 프로그램</span>
+    </div>
+    <p class="series-note">회사 규정을 묻는 직원 질문에는 → <a href="../essenna-b/">업무 AI 챗봇 에센나B</a></p>
+    <div class="act-hero">
+      <img src="img/evidence.webp" alt="답에 쓴 조문과 판례 목록이 붙은 에센나 Act 실제 화면" />
+      <img src="img/answer.webp" alt="질문에 조문 번호를 붙여 답하는 에센나 Act 실제 화면" class="act-hero__main" />
+      <img src="img/source.webp" alt="근거 조문의 원문이 창 안에 열린 에센나 Act 실제 화면" />
+    </div>
+  </div>
+</header>
+
+<!-- ═══ 회사가 얻는 것 ═══ -->
+<section class="section section--soft" style="padding-top:96px">
+  <div class="container">
+    <div class="section__head section__head--center">
+      <span class="eyebrow acc">VALUE</span>
+      <h2 class="section__title">결정하기 전에,<br/>확인할 것이 한눈에 보입니다</h2>
+      <p class="section__desc">대표님과 인사 · 총무 · 재무 담당자가 전문가를 만나기 전에 무엇을 확인해야 하는지 정리해 드립니다.</p>
+    </div>
+    <div class="pd-modules">
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
+        <div><div class="pd-module__name">일상 말로 물어도 찾습니다</div><p class="pd-module__desc">「수습 직원을 내보내려는데 뭘 지켜야 하나요?」처럼 물으면 알맞은 법과 조문을 찾아 답합니다.</p></div>
+      </div>
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg></span>
+        <div><div class="pd-module__name">답마다 근거를 붙입니다</div><p class="pd-module__desc">법령 · 시행령 · 별표 · 판례 · 고시 가운데 무엇을 보고 답했는지 보이고, 누르면 원문이 창 안에서 열립니다.</p></div>
+      </div>
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+        <div><div class="pd-module__name">인용한 조문을 다시 대조합니다</div><p class="pd-module__desc">답에 나온 조문과 판례가 자료에 실제로 있는지 한 번 더 맞춰 보고, 찾지 못하면 그대로 쓰지 말라고 알려 줍니다.</p></div>
+      </div>
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 0 0 6 0zM19 7l-3 7a3.5 3.5 0 0 0 6 0z"/></svg></span>
+        <div><div class="pd-module__name">우리 문서와 법을 견줍니다</div><p class="pd-module__desc">계약서나 취업규칙을 붙이면 조항마다 관련 법을 찾아, 확인할 조항과 이유를 위험이 큰 것부터 보여 줍니다.</p></div>
+      </div>
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div><div class="pd-module__name">기한을 먼저 알려 줍니다</div><p class="pd-module__desc">신고 · 통지 · 불복처럼 놓치면 되돌리기 어려운 기한을 앞에 놓고 할 일을 순서대로 정리합니다.</p></div>
+      </div>
+      <div class="pd-module">
+        <span class="pd-module__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+        <div><div class="pd-module__name">찾는 일은 PC 안에서</div><p class="pd-module__desc">법률 자료가 PC에 들어 있어 검색 사이트로 질문이 나가지 않습니다. AI에는 질문과 찾은 근거만 보냅니다.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 분야 ═══ -->
+<section class="section" id="fields">
+  <div class="container">
+    <div class="section__head section__head--center">
+      <span class="eyebrow acc">FIELDS</span>
+      <h2 class="section__title">회사 일에 자주 걸리는 열 분야</h2>
+      <p class="section__desc">어느 분야인지 몰라도 됩니다. 그냥 물으면 안내 비서가 알맞은 분야 AI에 이어 줍니다.</p>
+    </div>
+    <div class="act-fields">
+      <div class="act-field"><b>노동 · 인사</b><span>근로계약 · 임금 · 휴가 · 해고 · 취업규칙</span></div>
+      <div class="act-field"><b>산업안전</b><span>안전보건 의무 · 중대재해 · 산재</span></div>
+      <div class="act-field"><b>세법</b><span>법인세 · 부가세 · 원천세 · 세무조사</span></div>
+      <div class="act-field"><b>계약 · 거래</b><span>계약서 · 채권 · 손해배상 · 임대차</span></div>
+      <div class="act-field"><b>공정거래</b><span>하도급 · 가맹 · 대리점 · 표시광고</span></div>
+      <div class="act-field"><b>개인정보</b><span>수집 동의 · 위탁 · 유출 대응 · AI 규제</span></div>
+      <div class="act-field"><b>행정 · 인허가</b><span>인허가 · 과태료 · 행정처분 절차</span></div>
+      <div class="act-field"><b>지식재산</b><span>특허 · 상표 · 저작권 · 영업비밀</span></div>
+      <div class="act-field"><b>회사 운영</b><span>주주총회 · 이사회 · 정관</span></div>
+      <div class="act-field"><b>공공조달</b><span>입찰 · 적격심사 · 계약 이행</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 실제 화면 ═══ -->
+<section class="section section--soft" id="screens">
+  <div class="container">
+    <div class="section__head section__head--center">
+      <span class="eyebrow acc">SCREENS</span>
+      <h2 class="section__title">실제 화면으로 먼저 보세요</h2>
+      <p class="section__desc">에센나 Act에 실제로 물어보고 찍은 화면입니다.</p>
+    </div>
+    <div class="pd-row pd-row--flip">
+      <div class="pd-row__media"><img src="img/answer.webp" alt="질문에 대한 답과 아래에 붙은 근거 조문 목록이 보이는 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
+      <div>
+        <p class="pd-row__no">01 · 답과 근거</p>
+        <h3 class="pd-row__title">답 아래에 근거 조문이<br/>함께 나옵니다</h3>
+        <p class="pd-row__desc">무엇부터 확인할지, 지킬 기한은 언제인지 먼저 정리하고 그 근거가 된 조문과 판례를 아래에 붙입니다.</p>
+        <ul class="pd-panel__list"><li>결론과 확인할 것을 맨 앞에</li><li>근거마다 법령 이름과 조 번호</li><li>자료에서 찾지 못한 내용은 찾지 못했다고 표시</li></ul>
+      </div>
+    </div>
+    <div class="pd-row">
+      <div class="pd-row__media"><img src="img/source.webp" alt="근거 조문의 원문과 시행일이 창 안에 열린 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
+      <div>
+        <p class="pd-row__no">02 · 원문 보기</p>
+        <h3 class="pd-row__title">근거를 누르면<br/>원문이 바로 열립니다</h3>
+        <p class="pd-row__desc">따로 검색하지 않아도 조문 원문과 시행일이 창 안에서 열립니다. 답과 원문을 나란히 놓고 확인하세요.</p>
+        <ul class="pd-panel__list"><li>조문 · 별표 · 판례 · 고시 원문</li><li>시행일과 출처 표시</li><li>국가법령정보센터로 바로 가기</li></ul>
+      </div>
+    </div>
+    <div class="pd-row pd-row--flip">
+      <div class="pd-row__media"><img src="img/compare.webp" alt="붙인 계약서의 조항마다 관련 법과 확인할 이유를 보여 주는 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
+      <div>
+        <p class="pd-row__no">03 · 문서 견주기</p>
+        <h3 class="pd-row__title">계약서를 붙이면<br/>확인할 조항을 짚어 줍니다</h3>
+        <p class="pd-row__desc">우리 회사 계약서나 취업규칙을 붙이면 조항마다 관련 법을 찾아, 확인할 이유와 함께 보여 줍니다.</p>
+        <ul class="pd-panel__list"><li>워드 · PDF · 한글 파일</li><li>위험이 큰 조항부터</li><li>고칠지 말지는 회사가 판단</li></ul>
+      </div>
+    </div>
+    <div class="pd-row">
+      <div class="pd-row__media"><img src="img/search.webp" alt="회사가 자주 찾는 대법원 판례 목록이 보이는 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
+      <div>
+        <p class="pd-row__no">04 · 직접 찾아보기</p>
+        <h3 class="pd-row__title">회사가 자주 찾는 판례를<br/>먼저 골라 뒀습니다</h3>
+        <p class="pd-row__desc">법 이름이나 사건번호, 낱말로 직접 찾을 수도 있습니다. 퇴직금 · 통상임금 · 취업규칙처럼 회사에서 자주 찾는 대법원 판례는 찾아보기 첫 화면에 모아 뒀습니다.</p>
+        <ul class="pd-panel__list"><li>법령 · 판례 · 행정규칙을 한 번에 검색</li><li>조문은 앞뒤로 넘겨 읽기</li><li>AI 질문 수를 쓰지 않고 찾아보기</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 지키는 선 ═══ -->
+<section class="section">
+  <div class="container">
+    <div class="section__head section__head--center">
+      <span class="eyebrow acc">TRUST</span>
+      <h2 class="section__title">할 수 있는 일과<br/>하지 않는 일을 나눴습니다</h2>
+    </div>
+    <div class="act-lines">
+      <div class="act-line act-line--do">
+        <h3>에센나 Act가 하는 일</h3>
+        <ul>
+          <li>현행 법령 · 판례 · 행정규칙에서 관련 근거 찾기</li>
+          <li>법이 정한 요건과 절차, 기한을 알기 쉽게 정리</li>
+          <li>회사 문서에서 확인해 볼 조항 짚기</li>
+          <li>갖춰 둘 서류와 다음에 할 일 목록 만들기</li>
+        </ul>
+      </div>
+      <div class="act-line act-line--not">
+        <h3>하지 않는 일</h3>
+        <ul>
+          <li>이긴다 · 진다, 위법이다 같은 결론 내리기</li>
+          <li>소장 · 신고서 같은 서류를 대신 쓰거나 내기</li>
+          <li>특정 전문가를 소개하거나 연결하기</li>
+          <li>법을 피하는 방법 알려 주기</li>
+        </ul>
+      </div>
+    </div>
+    <p class="act-notice">AI의 답은 틀릴 수 있으며 변호사 · 노무사 · 세무사 등 자격 있는 전문가의 자문을 대신하지 않습니다. 분쟁이 시작됐거나 금액이 큰 일은 전문가에게 맡길 단계임을 답에서 알려 드립니다.</p>
+  </div>
+</section>
+
+<!-- ═══ 도입 단계 ═══ -->
+<section class="section section--soft" id="start">
+  <div class="container">
+    <div class="section__head section__head--center">
+      <span class="eyebrow acc">GET STARTED</span>
+      <h2 class="section__title">설치하면 바로 물어볼 수 있습니다</h2>
+      <p class="section__desc">따로 둘 서버도, AI 회사와의 계약도 필요 없습니다.</p>
+    </div>
+    <div class="pd-steps">
+      <div class="pd-step"><span class="pd-step__no">1</span><h3 class="pd-step__title">신청</h3><p class="pd-step__desc">구독 센터에서 PC 대수를 고르고 신청합니다. 30일은 결제 없이 써 봅니다.</p></div>
+      <div class="pd-step"><span class="pd-step__no">2</span><h3 class="pd-step__title">설치</h3><p class="pd-step__desc">메일로 받은 설치 파일을 실행합니다. 법률 자료가 함께 들어 있어 파일이 큽니다(약 630MB).</p></div>
+      <div class="pd-step"><span class="pd-step__no">3</span><h3 class="pd-step__title">켜기</h3><p class="pd-step__desc">라이선스 키를 넣거나, 서비전트를 쓰는 회사는 키 없이 그룹웨어 로그인으로 켭니다.</p></div>
+      <div class="pd-step"><span class="pd-step__no">4</span><h3 class="pd-step__title">질문</h3><p class="pd-step__desc">궁금한 일을 평소 말로 물어봅니다. 계약서나 회사 규정을 붙여도 됩니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 자주 묻는 질문 ═══ -->
+<section class="section">
+  <div class="container">
+    <div class="section__head section__head--center">
+      <span class="eyebrow acc">FAQ</span>
+      <h2 class="section__title">자주 묻는 질문</h2>
+    </div>
+    <div class="pd-faq">
+      <details>
+        <summary>답을 그대로 믿고 결정해도 되나요?</summary>
+        <p>아니요. 답은 결정 전에 확인할 것을 정리한 자료로 쓰시고, 붙어 있는 원문을 함께 봐 주세요. AI의 답은 틀릴 수 있고 자격 있는 전문가의 자문을 대신하지 않습니다.</p>
+      </details>
+      <details>
+        <summary>법이 바뀌면 어떻게 되나요?</summary>
+        <p>법률 자료는 설치 파일 안에 들어 있고, 화면에 자료 기준일이 표시됩니다. 지금 판은 법령이 2026년 12월 23일 기준이고, 판례는 2026년 10월 30일 선고분까지(세금 판례는 12월 11일)입니다. 새 자료는 새 판 설치 파일로 드리며, 기준일 뒤에 바뀐 내용은 국가법령정보센터에서 확인해 주세요.</p>
+      </details>
+      <details>
+        <summary>법률 자료는 어디에서 온 것인가요?</summary>
+        <p>출처는 법제처 국가법령정보센터이고, 세금 판례는 국세청 국세법령정보시스템입니다. 시행 중인 법령과 시행 예정 법령, 별표, 판례, 고시 · 훈령 · 예규가 들어 있습니다. 판례는 대법원 판결이 중심이고 하급심은 일부입니다. 자치법규와 부처별 법령해석은 아직 들어 있지 않습니다.</p>
+      </details>
+      <details>
+        <summary>질문과 계약서가 밖으로 나가나요?</summary>
+        <p>자료를 찾는 일은 PC 안에서 끝납니다. 답을 만들 때는 질문과 찾은 근거, 붙이신 문서에서 필요한 내용이 CGEssence 중계를 거쳐 AI 제공사(Anthropic)로 갑니다. 중계는 내용을 저장하지 않고 건수만 셉니다. AI 제공사는 API로 받은 내용을 모델 학습에 쓰지 않습니다(약관). 글자로 적힌 주민등록번호 · 카드번호 · 비밀번호는 보내기 전에 앱이 가립니다. 사진 속 글자와 이름 · 연락처는 가려지지 않으니, 필요 없는 개인정보는 지우고 물어봐 주세요.</p>
+      </details>
+      <details>
+        <summary>에센나B와 무엇이 다른가요?</summary>
+        <p>에센나B는 우리 회사 규정과 문서를 찾아 직원 질문에 답하고, 에센나 Act는 나라의 법령과 판례를 찾아 답합니다. 두 제품은 따로 쓰거나 함께 쓸 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>요금은 어떻게 되나요?</summary>
+        <p>쓰실 PC 1대에 월 29,000원(부가세 포함)이고 AI 사용료가 들어 있습니다. 한 달에 PC 1대당 질문 100번을 회사 안에서 나눠 쓰고, 매달 1일에 다시 채워집니다. 자세한 계산은 <a href="https://cgessence-pay.fly.dev/pricing/essenna-act" style="color:var(--acc);font-weight:700">요금 보기</a>에서 확인하실 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>어떤 PC에서 쓸 수 있나요?</summary>
+        <p>Windows 10 · 11 PC에서 씁니다. 법률 자료가 함께 설치되어 설치할 때 PC에 빈 공간이 4GB쯤 있어야 합니다(설치한 뒤에 쓰는 공간은 약 1.2GB). 휴대폰과 맥에서는 쓸 수 없습니다.</p>
+      </details>
+      <details>
+        <summary>해지 · 환불은 어떻게 하나요?</summary>
+        <p>「내 구독」에서 언제든 해지할 수 있고, 이미 결제한 기간이 끝날 때까지 그대로 씁니다. 자세한 기준은 <a href="../refund/" style="color:var(--acc);font-weight:700">환불 정책</a>에 있습니다.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 요금 ═══ -->
+<section class="section section--soft" id="plans">
+  <div class="container">
+    <div class="section__head section__head--center">
+      <span class="eyebrow acc">HOW TO START</span>
+      <h2 class="section__title">PC 한 대부터 시작합니다</h2>
+    </div>
+    <div class="pd-plans">
+      <div class="pd-plan pd-plan--sub">
+        <p class="pd-plan__tag">바로 쓰기</p>
+        <h3>월 구독</h3>
+        <p class="pd-plan__how">PC 1대 월 29,000원 · 부가세와 AI 사용료 포함</p>
+        <p>구독 센터에서 신청하면 라이선스 키와 Windows 설치 파일을 메일로 보내 드립니다. 서비전트를 쓰는 회사는 직원이 그룹웨어 홈에서 설치하고, 키 없이 그룹웨어 로그인으로 켭니다.</p>
+        <ul><li>30일 무료 체험 — 결제 없이 먼저 써 보기</li><li>한 달에 PC 1대당 질문 100번</li><li>언제든 해지 — 결제한 기간 끝까지 사용</li></ul>
+        <div class="pd-plan__acts"><a href="https://cgessence-pay.fly.dev/checkout/essenna-act" class="btn btn--acc">무료 체험 · 구독 신청</a><a href="https://cgessence-pay.fly.dev/pricing/essenna-act" class="btn btn--ghost">요금 보기</a></div>
+      </div>
+      <div class="pd-plan">
+        <p class="pd-plan__tag">먼저 물어보기</p>
+        <h3>도입 문의</h3>
+        <p class="pd-plan__how">여러 대를 쓰거나, 써 보기 전에 궁금한 것이 있을 때</p>
+        <p>쓰실 PC 대수와 자주 확인하는 분야를 알려 주시면 알맞은 시작 방법을 안내드립니다.</p>
+        <div class="pd-plan__acts"><a href="mailto:cge@cgessence.co.kr?subject=%EC%97%90%EC%84%BC%EB%82%98%20Act%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98" class="btn btn--acc">메일로 문의</a><a href="tel:010-3369-5635" class="btn btn--ghost">전화 010-3369-5635</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 문의 ═══ -->
+<section class="cta" id="contact" style="background:#141f42;">
+  <div class="container cta__inner">
+    <h2 class="cta__title">법이 궁금할 때,<br/>근거부터 확인하세요</h2>
+    <p class="cta__desc">30일 동안 결제 없이 써 보실 수 있습니다. 궁금한 점은 편하게 물어봐 주세요.</p>
+    <div class="cta__actions">
+      <a href="mailto:cge@cgessence.co.kr?subject=%EC%97%90%EC%84%BC%EB%82%98%20Act%20%EB%8F%84%EC%9E%85%20%EB%AC%B8%EC%9D%98" class="btn btn--acc">도입 문의 메일</a>
+      <a href="tel:010-3369-5635" class="btn btn--ghost">전화 010-3369-5635</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ 푸터 ═══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <a href="../" class="footer__brand">
+        <img src="../img/logo-symbol.png?v=1" alt="" class="footer__brand-logo"/>
+        <span class="brand-name"><b>CG</b>Essence</span>
+      </a>
+      <div class="footer__links">
+        <a href="../">회사 소개</a>
+        <a href="../servigent/">서비전트</a>
+        <a href="../servit/">서비트</a>
+        <a href="../servim/">서빔</a>
+        <a href="../serviq/">서비큐</a>
+        <a href="../essenna-b/">에센나B</a>
+        <a href="./">에센나 Act</a>
+        <a href="../essenna/">에센나S</a>
+        <a href="../servishield/">서비쉴드</a>
+        <a href="#contact">도입 문의</a>
+      </div>
+    </div>
+    <div class="footer__info">
+      <span>상호 씨지에센스(CGEssence)</span><span>대표 김창교</span><span>사업자등록번호 566-30-01786</span><span>통신판매업 신고번호 제2025-수원영통-1454호</span><br/>
+      <span>경기도 수원시 영통구 대학로 16, 171호</span><span>cge@cgessence.co.kr</span><span>010-3369-5635</span>
+    </div>
+    <div class="footer__legal"><a href="../terms/">이용약관</a><a href="../privacy/" class="b">개인정보처리방침</a><a href="../refund/">환불 정책</a><a href="https://cgessence-pay.fly.dev/account">내 구독</a></div>
+    <p class="footer__copy">© 2026 CGEssence. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../js/product.js?v=1"></script>
+</body>
+</html>
