@@ -466,6 +466,8 @@ h1, h2, h3 { color: var(--navy); letter-spacing: -0.02em; line-height: 1.32; }
 .bizg .biz--g3 { grid-template-columns: repeat(3, 1fr); }
 .bizg .biz--g2 { grid-template-columns: repeat(2, 1fr); }
 .bizg .biz--g1 { grid-template-columns: 1fr; }
+#ai-chatbot .biz__name { font-size: 1.5rem; }
+#ai-chatbot .biz__name small { display: block; margin: 5px 0 0; }
 /* 04 회사 PC 통합 보안(12-23): 서비쉴드 카드 1칸 + 기능 세 묶음 2칸 — 상세 페이지가 없어 기능을 카드 옆에 펼친다 */
 .bizsec { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .bizsec__panel { grid-column: span 2; }
