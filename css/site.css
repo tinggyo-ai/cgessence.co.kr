@@ -296,7 +296,7 @@ h1, h2, h3 { color: var(--navy); letter-spacing: -0.02em; line-height: 1.32; }
 @media (max-width: 1100px) {
   .nav__links .nav__link span { display: none; }  /* 좁은 폭: 메뉴 옆 회색 보조 글씨 숨김(12-08 세 묶음 뒤로는 묶음 목록 안에만 있음) */
 }
-@media (max-width: 880px) {
+@media (max-width: 940px) {
   .nav__links { display: none; }  /* 메뉴 8칸이 한 줄에 안 들어가는 폭부터 햄버거 메뉴 */
   .nav__hamburger { display: flex; }
 }
