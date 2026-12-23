@@ -11,7 +11,7 @@
   <link rel="icon" type="image/png" href="../img/favicon.png?v=1" />
   <link rel="apple-touch-icon" href="../img/apple-touch-icon.png?v=1" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="../css/site.css?v=14" />
+  <link rel="stylesheet" href="../css/site.css?v=13" />
   <link rel="stylesheet" href="../css/product.css?v=4" />
   <style>
     /* 에센나 Act — 앱과 같은 남색 · 금색. 틀은 product.css */
@@ -22,10 +22,10 @@
     .series-note { margin-top: 18px; font-size: 0.9rem; color: var(--ghost); }
     .series-note a { color: var(--acc); font-weight: 600; }
     .series-note a:hover { text-decoration: underline; }
-    .act-hero { max-width: 1080px; margin: 56px auto 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--line);
-      box-shadow: 0 2px 6px rgba(13,36,73,0.08), 0 30px 70px rgba(13,36,73,0.20); }
-    .act-hero img { display: block; width: 100%; height: auto; }
-    .act-shot { display: block; width: 100%; height: auto; border-radius: 12px; box-shadow: 0 2px 6px rgba(13,36,73,0.08), 0 18px 44px rgba(13,36,73,0.16); }
+    .act-hero { display: flex; justify-content: center; align-items: center; gap: 18px; max-width: 1080px; margin: 56px auto 0; }
+    .act-hero img { display: block; width: 30%; height: auto; filter: drop-shadow(0 24px 40px rgba(13,36,73,0.28)); }
+    .act-hero__main { position: relative; z-index: 1; width: 36% !important; }
+    .act-shot { display: block; width: 100%; max-width: 400px; height: auto; margin: 0 auto; filter: drop-shadow(0 18px 34px rgba(13,36,73,0.24)); }
     /* 분야 */
     .act-fields { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
     .act-field { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 18px; }
@@ -48,7 +48,9 @@
       .act-field { padding: 16px 14px; }
       .act-lines { grid-template-columns: 1fr; }
       .act-line { padding: 24px 22px; }
-      .act-hero { margin-top: 36px; border-radius: 10px; }
+      .act-hero { margin-top: 36px; }
+      .act-hero img:not(.act-hero__main) { display: none; }
+      .act-hero__main { width: 88% !important; max-width: 360px; margin: 0; }
     }
   </style>
 </head>
@@ -122,7 +124,11 @@
       <span>분야별 AI 10종</span><span>현행 법령 5,689건</span><span>판례 125,684건</span><span>행정규칙 22,810건</span><span>근거 조문 원문 보기</span><span>계약서 · 규정 견주기</span><span>서비전트 그룹웨어 연결</span><span>Windows 프로그램</span>
     </div>
     <p class="series-note">회사 규정을 묻는 직원 질문에는 → <a href="../essenna-b/">업무 AI 챗봇 에센나B</a></p>
-    <div class="act-hero"><img src="img/hero.png" alt="에센나 Act 창 — 질문에 답하고 근거가 된 조문을 아래에 붙여 보여 주는 실제 화면" /></div>
+    <div class="act-hero">
+      <img src="img/evidence.webp" alt="답에 쓴 조문과 판례 목록이 붙은 에센나 Act 실제 화면" />
+      <img src="img/answer.webp" alt="질문에 조문 번호를 붙여 답하는 에센나 Act 실제 화면" class="act-hero__main" />
+      <img src="img/source.webp" alt="근거 조문의 원문이 창 안에 열린 에센나 Act 실제 화면" />
+    </div>
   </div>
 </header>
 
@@ -192,19 +198,19 @@
     <div class="section__head section__head--center">
       <span class="eyebrow acc">SCREENS</span>
       <h2 class="section__title">실제 화면으로 먼저 보세요</h2>
-      <p class="section__desc">가상의 회사로 찍은 화면입니다.</p>
+      <p class="section__desc">에센나 Act에 실제로 물어보고 찍은 화면입니다.</p>
     </div>
     <div class="pd-row pd-row--flip">
-      <div class="pd-row__media"><img src="img/answer.png" alt="질문에 대한 답과 아래에 붙은 근거 조문 목록이 보이는 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
+      <div class="pd-row__media"><img src="img/answer.webp" alt="질문에 대한 답과 아래에 붙은 근거 조문 목록이 보이는 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
       <div>
         <p class="pd-row__no">01 · 답과 근거</p>
         <h3 class="pd-row__title">답 아래에 근거 조문이<br/>함께 나옵니다</h3>
         <p class="pd-row__desc">무엇부터 확인할지, 지킬 기한은 언제인지 먼저 정리하고 그 근거가 된 조문과 판례를 아래에 붙입니다.</p>
-        <ul class="pd-panel__list"><li>기한과 확인할 것을 맨 앞에</li><li>근거마다 법령 이름과 조 번호</li><li>자료에서 찾지 못한 내용은 찾지 못했다고 표시</li></ul>
+        <ul class="pd-panel__list"><li>결론과 확인할 것을 맨 앞에</li><li>근거마다 법령 이름과 조 번호</li><li>자료에서 찾지 못한 내용은 찾지 못했다고 표시</li></ul>
       </div>
     </div>
     <div class="pd-row">
-      <div class="pd-row__media"><img src="img/source.png" alt="근거 조문의 원문과 시행일이 창 안에 열린 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
+      <div class="pd-row__media"><img src="img/source.webp" alt="근거 조문의 원문과 시행일이 창 안에 열린 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
       <div>
         <p class="pd-row__no">02 · 원문 보기</p>
         <h3 class="pd-row__title">근거를 누르면<br/>원문이 바로 열립니다</h3>
@@ -213,7 +219,7 @@
       </div>
     </div>
     <div class="pd-row pd-row--flip">
-      <div class="pd-row__media"><img src="img/compare.png" alt="붙인 계약서의 조항마다 관련 법과 확인할 이유를 보여 주는 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
+      <div class="pd-row__media"><img src="img/compare.webp" alt="붙인 계약서의 조항마다 관련 법과 확인할 이유를 보여 주는 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
       <div>
         <p class="pd-row__no">03 · 문서 견주기</p>
         <h3 class="pd-row__title">계약서를 붙이면<br/>확인할 조항을 짚어 줍니다</h3>
@@ -222,12 +228,12 @@
       </div>
     </div>
     <div class="pd-row">
-      <div class="pd-row__media"><img src="img/start.png" alt="회사 그룹웨어로 시작하는 에센나 Act 첫 화면" loading="lazy" class="act-shot" /></div>
+      <div class="pd-row__media"><img src="img/search.webp" alt="회사가 자주 찾는 대법원 판례 목록이 보이는 에센나 Act 실제 화면" loading="lazy" class="act-shot" /></div>
       <div>
-        <p class="pd-row__no">04 · 그룹웨어 연결</p>
-        <h3 class="pd-row__title">서비전트를 쓰면<br/>키 없이 시작합니다</h3>
-        <p class="pd-row__desc">그룹웨어 로그인으로 켜고, 이름과 회사 이름만 받아 옵니다. 그룹웨어의 결재 · 게시글 · 메일은 읽지 않습니다.</p>
-        <ul class="pd-panel__list"><li>그룹웨어 홈에서 설치</li><li>키를 옮겨 적지 않아도 바로 켜기</li><li>퇴사하면 연결도 함께 끊김</li></ul>
+        <p class="pd-row__no">04 · 직접 찾아보기</p>
+        <h3 class="pd-row__title">회사가 자주 찾는 판례를<br/>먼저 골라 뒀습니다</h3>
+        <p class="pd-row__desc">법 이름이나 사건번호, 낱말로 직접 찾을 수도 있습니다. 퇴직금 · 통상임금 · 취업규칙처럼 회사에서 자주 찾는 대법원 판례는 찾아보기 첫 화면에 모아 뒀습니다.</p>
+        <ul class="pd-panel__list"><li>법령 · 판례 · 행정규칙을 한 번에 검색</li><li>조문은 앞뒤로 넘겨 읽기</li><li>AI 질문 수를 쓰지 않고 찾아보기</li></ul>
       </div>
     </div>
   </div>
